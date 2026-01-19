@@ -1,0 +1,8 @@
+*.zip
+*.txt
+valentine_single.html
+milk_mocha_*.png
+valentine_proposal_cat.png
+valentine_success_celebration.png
+node_modules/
+.DS_Store
